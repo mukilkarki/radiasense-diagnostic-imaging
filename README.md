@@ -79,7 +79,7 @@ radiasense-diagnostic-imaging/
 First, clone the repository and move into the project directory:
 
 ```bash
-git clone https://github.com/<your-username>/radiasense-diagnostic-imaging.git
+git clone https://github.com/mukilkarki/radiasense-diagnostic-imaging.git
 cd radiasense-diagnostic-imaging
 ```
 
